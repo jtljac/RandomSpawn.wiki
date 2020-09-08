@@ -10,3 +10,5 @@ The available commands in this mod are detailed below:
 /spawnreset [player] - Resets the given player's spawn, setting it to a new location
 
 /setspawn - Sets the centre point of the spawn area.
+
+/setplayerspawn [player] - Sets the spawn of the given player to your location
