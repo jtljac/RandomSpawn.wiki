@@ -6,4 +6,6 @@ Using a permission mod, like [Forge Essentials](https://www.curseforge.com/minec
 | /spawn [player]  | datrandomteleport.rspawn.spawnother  | op |
 | /spawnreset | datrandomteleport.rspawn.spawnreset | all |
 | /spawnreset [player] | datrandomteleport.rspawn.spawnresetother | op |
-| /setspawn | datrandomteleport.rspawn.admin | op |
+| /setspawn | datrandomteleport.rspawn.setcentre| op |
+| /setplayerspawn | datrandomteleport.rspawn.setplayerspawn | op |
+| /setplayerspawn [player] | datrandomteleport.rspawn.setplayerspawn | op |
